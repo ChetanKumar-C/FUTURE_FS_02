@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mini CRM - Add Lead</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Client Lead Management System</h1>
+
+    <h2>Add New Lead</h2>
+
+    <form onsubmit="return false;">
+
+    <label>Name:</label><br>
+    <input type="text" id="name"><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email"><br><br>
+
+    <label>Status:</label><br>
+    <select id="status">
+        <option>New</option>
+        <option>Contacted</option>
+        <option>Converted</option>
+    </select><br><br>
+
+    <button type="button" onclick="addLead()">Add Lead</button>
+
+</form>
+
+
+    <h2>Leads List</h2>
+
+    <table border="1" cellpadding="8">
+    <thead>
+        <tr>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+    <tbody id="leadsTable">
+        <!-- Leads will appear here -->
+    </tbody>
+    </table>
+
+<script src="script.js"></script>
+
+
+</body>
+</html>
